@@ -1,0 +1,225 @@
+.st-key-auth_shell {
+  --landing-blue: #2563eb;
+  --landing-blue-dark: #1d4ed8;
+  --landing-navy: #0f172a;
+  --landing-muted: #64748b;
+  --landing-line: #e2e8f0;
+  max-width: 1050px;
+  margin: 36px auto;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+.st-key-auth_shell .auth-brand-panel {
+  min-height: 530px;
+  padding: clamp(28px, 4vw, 52px);
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 12% 95%, rgb(96 165 250 / 25%), transparent 42%),
+    linear-gradient(145deg, #0f2f68 0%, #17469b 54%, #2563eb 100%);
+  color: #fff;
+}
+
+.st-key-auth_shell .auth-brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.st-key-auth_shell .auth-brand-mark {
+  display: grid;
+  width: 35px;
+  height: 35px;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 25%);
+  border-radius: 10px;
+  background: rgb(255 255 255 / 13%);
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.st-key-auth_shell .auth-panel-eyebrow {
+  display: block;
+  margin-top: clamp(70px, 10vw, 128px);
+  color: #bfdbfe;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.st-key-auth_shell .auth-brand-panel h1 {
+  max-width: 430px;
+  margin: 12px 0;
+  color: #fff;
+  font-size: clamp(30px, 3.5vw, 43px);
+  font-weight: 720;
+  letter-spacing: -0.055em;
+  line-height: 1.12;
+}
+
+.st-key-auth_shell .auth-brand-panel > p {
+  max-width: 420px;
+  margin: 0;
+  color: #dbeafe;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.st-key-auth_shell .auth-panel-points {
+  display: grid;
+  gap: 13px;
+  margin-top: 28px;
+  color: #eff6ff;
+  font-size: 11px;
+  font-weight: 560;
+}
+
+.st-key-auth_shell .auth-panel-points span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.st-key-auth_shell .auth-panel-points i {
+  display: grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 15%);
+  color: #bbf7d0;
+  font-size: 11px;
+  font-style: normal;
+}
+
+.st-key-auth_shell .st-key-auth_card {
+  padding: clamp(24px, 4vw, 46px);
+  border: 1px solid var(--landing-line);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 18px 48px rgb(15 23 42 / 7%);
+}
+
+.st-key-auth_shell .auth-form-heading {
+  margin-bottom: 23px;
+}
+
+.st-key-auth_shell .auth-form-heading h2 {
+  margin: 8px 0;
+  color: var(--landing-navy);
+  font-size: 28px;
+  font-weight: 730;
+  letter-spacing: -0.05em;
+}
+
+.st-key-auth_shell .auth-form-heading p {
+  margin: 0;
+  color: var(--landing-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.st-key-auth_shell .stTextInput label {
+  color: #334155;
+  font-size: 11px;
+  font-weight: 620;
+}
+
+.st-key-auth_shell .stTextInput input {
+  min-height: 43px;
+  border-color: #dbe3ee;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 12px;
+}
+
+.st-key-auth_shell .stTextInput input:focus {
+  border-color: var(--landing-blue);
+  box-shadow: 0 0 0 2px rgb(37 99 235 / 13%);
+}
+
+.st-key-auth_shell .st-key-login_form button,
+.st-key-auth_shell .st-key-signup_form button {
+  min-height: 44px;
+  margin-top: 9px;
+  border: 1px solid var(--landing-blue);
+  border-radius: 8px;
+  background: var(--landing-blue);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 680;
+}
+
+.st-key-auth_shell .st-key-login_form button:hover,
+.st-key-auth_shell .st-key-signup_form button:hover {
+  border-color: var(--landing-blue-dark);
+  background: var(--landing-blue-dark);
+}
+
+.st-key-auth_shell .auth-switch-prompt {
+  margin: 15px 0 5px;
+  color: var(--landing-muted);
+  font-size: 11px;
+  text-align: center;
+}
+
+.st-key-auth_shell .st-key-auth_go_signup button,
+.st-key-auth_shell .st-key-auth_go_login button,
+.st-key-auth_shell .st-key-auth_login_demo button {
+  min-height: 39px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 630;
+}
+
+.st-key-auth_shell .auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 20px 0 15px;
+  color: #8a97a9;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.st-key-auth_shell .auth-divider::before,
+.st-key-auth_shell .auth-divider::after {
+  height: 1px;
+  flex: 1;
+  background: #e9eef5;
+  content: "";
+}
+
+.st-key-auth_shell .auth-back-home {
+  margin-top: 10px;
+}
+
+@media (max-width: 700px) {
+  .st-key-auth_shell {
+    margin-top: 8px;
+  }
+
+  .st-key-auth_shell .auth-brand-panel {
+    min-height: 0;
+    padding: 25px;
+  }
+
+  .st-key-auth_shell .auth-panel-eyebrow {
+    margin-top: 28px;
+  }
+
+  .st-key-auth_shell .auth-brand-panel h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .st-key-auth_shell .st-key-auth_card {
+    padding: 20px;
+  }
+}
